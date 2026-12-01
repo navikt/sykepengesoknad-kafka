@@ -14,7 +14,6 @@ data class SykepengesoknadDTO(
     val korrigerer: String? = null,
     val korrigertAv: String? = null,
     val soktUtenlandsopphold: Boolean? = null,
-    val arbeidsgiverForskutterer: ArbeidsgiverForskuttererDTO? = null,
     val fom: LocalDate? = null,
     val tom: LocalDate? = null,
     val dodsdato: LocalDate? = null,
