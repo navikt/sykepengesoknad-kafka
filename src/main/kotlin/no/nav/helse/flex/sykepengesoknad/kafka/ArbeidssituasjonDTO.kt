@@ -8,5 +8,6 @@ enum class ArbeidssituasjonDTO {
     FRILANSER,
     ARBEIDSTAKER,
     ARBEIDSLEDIG,
+    VERNEPLIKTIG,
     ANNET,
 }
