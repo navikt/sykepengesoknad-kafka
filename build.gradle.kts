@@ -5,7 +5,7 @@ plugins {
     id("java")
     id("maven-publish")
     id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
-    kotlin("jvm") version "2.4.10"
+    kotlin("jvm") version "2.5.0"
 }
 
 repositories {
